@@ -1,10 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import styles from "./Booktransition.module.scss";
 const closedBook =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/closedBook.webp";
+  "https://static.bits-oasis.org/closedBook.webp";
 
 const openBook =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/book.png";
+  "https://static.bits-oasis.org/book.png";
 /* =====================================================
    DESKTOP TIMELINE (ms)   —   width >= FLIGHT_MIN_WIDTH
 

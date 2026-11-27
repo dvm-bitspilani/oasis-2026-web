@@ -8,16 +8,16 @@ import {
 import styles from "./InstructionModal.module.scss";
 
 const scrollBar =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/line.png";
+  "https://static.bits-oasis.org/line.png";
 
 const scrollHead =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/v1790459176/wheel.png";
+  "https://static.bits-oasis.org/wheel.png";
 
 const modalFrame =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/modalFrame.webp";
+  "https://static.bits-oasis.org/modalFrame.webp";
 
 const modalFrameMobile =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/modalFrameMobile.webp";
+  "https://static.bits-oasis.org/modalFrameMobile.webp";
 
 import ReactDOM from "react-dom";
 

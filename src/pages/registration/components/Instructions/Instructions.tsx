@@ -4,25 +4,25 @@ import styles from "./Instructions.module.scss";
 import { GoogleLogin } from "@react-oauth/google";
 import InstructionModal from "../InstructionModal/InstructionModal";
 const leftbottom =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/leftbottom.png";
+  "https://static.bits-oasis.org/leftbottom.png";
 
 const rightbottom =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/rightbottom.png";
+  "https://static.bits-oasis.org/rightbottom.png";
 
 const lefttop =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/lefttop.png";
+  "https://static.bits-oasis.org/lefttop.png";
 
 const righttop =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/righttop.png";
+  "https://static.bits-oasis.org/righttop.png";
 
 const rightmid =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/rightmid.png";
+  "https://static.bits-oasis.org/rightmid.png";
 
 const book =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/closedBook.webp";
+  "https://static.bits-oasis.org/closedBook.webp";
 
 const backBtn =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/regBackButton.webp";
+  "https://static.bits-oasis.org/regBackButton.webp";
 /* Scroll slide-out. Runs at t=0 of the book timeline, so the
    scroll is on its way off screen while the book lifts off
    (Booktransition's FLY_DELAY is 350ms). */

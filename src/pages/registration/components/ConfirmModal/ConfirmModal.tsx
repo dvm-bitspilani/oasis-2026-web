@@ -801,11 +801,11 @@ import axios from "axios";
 import { useCookies } from "react-cookie";
 import ReactDOM from "react-dom";
 
-const modalFrame = "https://res.cloudinary.com/bhfhuzru/image/upload/modalFrame.webp";
-const modalFrameMobile = "https://res.cloudinary.com/bhfhuzru/image/upload/modalFrameMobile.webp";
-const scrollBar = "https://res.cloudinary.com/bhfhuzru/image/upload/line.png";
-const scrollHead = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790459176/wheel.png";
-const bannerBg = "https://res.cloudinary.com/bhfhuzru/image/upload/inputBg.png";
+const modalFrame = "https://static.bits-oasis.org/modalFrame.webp";
+const modalFrameMobile = "https://static.bits-oasis.org/modalFrameMobile.webp";
+const scrollBar = "https://static.bits-oasis.org/line.png";
+const scrollHead = "https://static.bits-oasis.org/wheel.png";
+const bannerBg = "https://static.bits-oasis.org/inputBg.png";
 
 type PropsType = {
   onCancel: () => void;

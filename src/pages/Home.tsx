@@ -16,24 +16,24 @@ import twitterIcon from "../assets/links/twitter.png";
 import LinkdinIcon from "../assets/links/linkdin.png";
 import youtubeIcon from "../assets/links/youtube.png";
 import bgPath from "../assets/links/bg.png";
-const bg = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790465230/bg.jpg";
-const sandImg = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790454105/sandfinal.webp";
-const sandMob = "https://res.cloudinary.com/bhfhuzru/image/upload/maybefinalsorry.webp";
-const cloudSmall = "https://res.cloudinary.com/bhfhuzru/image/upload/cloudSmall.svg";
-const cloudBig = "https://res.cloudinary.com/bhfhuzru/image/upload/cloudBig.svg";
-const cloudThree = "https://res.cloudinary.com/bhfhuzru/image/upload/cloudThree.svg";
-const Castle = "https://res.cloudinary.com/bhfhuzru/image/upload/castlefinal2.png";
-const Moon = "https://res.cloudinary.com/bhfhuzru/image/upload/Moon.webp";
-const LogoOasis = "https://res.cloudinary.com/bhfhuzru/image/upload/LogoOasisi.webp";
+const bg = "https://static.bits-oasis.org/bg.jpg";
+const sandImg = "https://static.bits-oasis.org/sandfinal.webp";
+const sandMob = "https://static.bits-oasis.org/maybefinalsorry.webp";
+const cloudSmall = "https://static.bits-oasis.org/cloudSmall.svg";
+const cloudBig = "https://static.bits-oasis.org/cloudBig.svg";
+const cloudThree = "https://static.bits-oasis.org/cloudThree.svg";
+const Castle = "https://static.bits-oasis.org/castlefinal2.png";
+const Moon = "https://static.bits-oasis.org/Moon.webp";
+const LogoOasis = "https://static.bits-oasis.org/LogoOasisi.webp";
 /* The register button artwork is split into two layers so the shine can be
    masked to the carpet alone. Both files are expected to be exported on the
    SAME canvas as the old cactuschange.png — that is what lets them stack at
    inset: 0 and line back up into the original composition. */
-const RegCactus = "https://res.cloudinary.com/bhfhuzru/image/upload/regCactus.png";
-const RegCarpet = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790454104/regCarpet.png";
+const RegCactus = "https://static.bits-oasis.org/regCactus.png";
+const RegCarpet = "https://static.bits-oasis.org/regCarpet.png";
 
-const camelLand = "https://res.cloudinary.com/bhfhuzru/image/upload/camel1.svg";
-const camelLand2 = "https://res.cloudinary.com/bhfhuzru/image/upload/camel2.svg";
+const camelLand = "https://static.bits-oasis.org/camel1.svg";
+const camelLand2 = "https://static.bits-oasis.org/camel2.svg";
 
 
 

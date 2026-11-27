@@ -3944,32 +3944,32 @@ import ConfirmModal from "../ConfirmModal/ConfirmModal";
 import EventsModal from "../EventsModal/EventsModal";
 
 const bg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/inputBg.png";
+  "https://static.bits-oasis.org/inputBg.png";
 const btn =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/btn.png";
+  "https://static.bits-oasis.org/btn.png";
 const RegBg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/RegBg.png";
+  "https://static.bits-oasis.org/RegBg.png";
 const searchBg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/searchBg.png";
+  "https://static.bits-oasis.org/searchBg.png";
 
 const leftbottom =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/leftbottom.png";
+  "https://static.bits-oasis.org/leftbottom.png";
 const lefttop =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/lefttop.png";
+  "https://static.bits-oasis.org/lefttop.png";
 const rightbottom =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/rightbottom.png";
+  "https://static.bits-oasis.org/rightbottom.png";
 const righttop =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/righttop.png";
+  "https://static.bits-oasis.org/righttop.png";
 const rightmid =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/rightmid.png";
+  "https://static.bits-oasis.org/rightmid.png";
 const backBtn =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/regBackButton.webp";
+  "https://static.bits-oasis.org/regBackButton.webp";
 const book =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/book.png";
+  "https://static.bits-oasis.org/book.png";
 const line =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/line.png";
+  "https://static.bits-oasis.org/line.png";
 const wheel =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/v1790459176/wheel.png";
+  "https://static.bits-oasis.org/wheel.png";
 
 interface Event {
   id: number;

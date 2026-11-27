@@ -5,21 +5,21 @@ import gsap from "gsap";
 import styles from "../styles/ComingSoon.module.scss";
 
 const bg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/v1790465230/bg.jpg";
+  "https://static.bits-oasis.org/bg.jpg";
 
 import sandImg from "../assets/Sand2.png" 
 
 const cloudSmall =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/cloudSmall.svg";
+  "https://static.bits-oasis.org/cloudSmall.svg";
 
 const cloudBig =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/cloudBig.svg";
+  "https://static.bits-oasis.org/cloudBig.svg";
 
 const cloudThree =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/cloudThree.svg";
+  "https://static.bits-oasis.org/cloudThree.svg";
 
 const Moon =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/Moon.png";
+  "https://static.bits-oasis.org/Moon.png";
 
 import ShootingStars from "../components/ShootingStars";
 
