@@ -803,9 +803,9 @@ import ReactDOM from "react-dom";
 
 const modalFrame = "https://static.bits-oasis.org/modalFrame.webp";
 const modalFrameMobile = "https://static.bits-oasis.org/modalFrameMobile.webp";
-const scrollBar = "https://static.bits-oasis.org/line.png";
-const scrollHead = "https://static.bits-oasis.org/wheel.png";
-const bannerBg = "https://static.bits-oasis.org/inputBg.png";
+const scrollBar = "https://static.bits-oasis.org/line.webp";
+const scrollHead = "https://static.bits-oasis.org/wheel.webp";
+const bannerBg = "https://static.bits-oasis.org/inputBg.webp";
 
 type PropsType = {
   onCancel: () => void;

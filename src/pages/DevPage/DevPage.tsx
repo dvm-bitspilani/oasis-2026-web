@@ -2,17 +2,17 @@ import { useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import Character from "./character";
 import { MEMBERS } from "./DevMembers";
-import bg from "../../assets/DevPage/bg.png";
-import heading from "../../assets/DevPage/heading.png";
+import bg from "../../assets/DevPage/bg.webp";
+import heading from "../../assets/DevPage/heading.webp";
 import styles from "../../styles/DevPage/DevPage.module.scss";
-import Frontend from "../../assets/DevPage/Frontend.png";
-import Backend from "../../assets/DevPage/Backend.png";
-import Ui from "../../assets/DevPage/ui.png";
-import BackButton from "../../assets/DevPage/BackButton.png";
-import bgPink from "../../assets/DevPage/bpPink.png";
-import bgPurple from "../../assets/DevPage/bgPurple.png";
-import bgBlue from "../../assets/DevPage/bgBlue.png";
-import rightTop from "../../assets/DevPage/rightTop.png";
+import Frontend from "../../assets/DevPage/Frontend.webp";
+import Backend from "../../assets/DevPage/Backend.webp";
+import Ui from "../../assets/DevPage/ui.webp";
+import BackButton from "../../assets/DevPage/BackButton.webp";
+import bgPink from "../../assets/DevPage/bpPink.webp";
+import bgPurple from "../../assets/DevPage/bgPurple.webp";
+import bgBlue from "../../assets/DevPage/bgBlue.webp";
+import rightTop from "../../assets/DevPage/rightTop.webp";
 
 type Vertical = "Frontend" | "Backend" | "Ui";
 

@@ -1,16 +1,16 @@
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import { useTransition } from "../context/TransitionProvider";
 import gsap from "gsap";
-import lidInner from "../assets/ham/lidInner.png";
-import lidDome from "../assets/ham/lidDome.png";
-import lidEdge from "../assets/ham/lidEdge.png";
-import chestWell from "../assets/ham/chestWell.png";
-import chestBase from "../assets/ham/chestBase.png";
-import sandBottom from "../assets/ham/sandBottom.png";
-import sandAbove from "../assets/ham/sandAbove.png";
-import board from "../assets/ham/board.png";
-import guitarBook from "../assets/ham/guitarBook.png";
-import trunkStuff from "../assets/ham/trunkStuff.png";
+import lidInner from "../assets/ham/lidInner.webp";
+import lidDome from "../assets/ham/lidDome.webp";
+import lidEdge from "../assets/ham/lidEdge.webp";
+import chestWell from "../assets/ham/chestWell.webp";
+import chestBase from "../assets/ham/chestBase.webp";
+import sandBottom from "../assets/ham/sandBottom.webp";
+import sandAbove from "../assets/ham/sandAbove.webp";
+import board from "../assets/ham/board.webp";
+import guitarBook from "../assets/ham/guitarBook.webp";
+import trunkStuff from "../assets/ham/trunkStuff.webp";
 import bgHome from "../assets/home/bg.jpg";
 import styles from "../styles/Ham.module.scss";
 

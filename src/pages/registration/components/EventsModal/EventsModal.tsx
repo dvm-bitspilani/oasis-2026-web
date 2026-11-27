@@ -6,7 +6,7 @@ const modalFrameMobile =
   "https://static.bits-oasis.org/modalFrameMobile.webp";
 
 const bannerBg =
-  "https://static.bits-oasis.org/inputBg.png";
+  "https://static.bits-oasis.org/inputBg.webp";
 
   type PropsType = {
     handleEvent: () => void;

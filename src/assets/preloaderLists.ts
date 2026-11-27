@@ -1,20 +1,22 @@
 import hamLine from "./hamLine.svg";
 import navCircle from "./navCircle.svg";
 import navSan from "./navSan.svg";
-import sandBottom from "./ham/sandBottom.png";
-import sandAbove from "./ham/sandAbove.png";
-import board from "./ham/board.png";
-import guitarBook from "./ham/guitarBook.png";
-import trunkStuff from "./ham/trunkStuff.png";
-import lidInner from "./ham/lidInner.png";
-import lidDome from "./ham/lidDome.png";
-import lidEdge from "./ham/lidEdge.png";
-import chestWell from "./ham/chestWell.png";
-import chestBase from "./ham/chestBase.png";
+import sandBottom from "./ham/sandBottom.webp";
+import sandAbove from "./ham/sandAbove.webp";
+import board from "./ham/board.webp";
+import guitarBook from "./ham/guitarBook.webp";
+import trunkStuff from "./ham/trunkStuff.webp";
+import lidInner from "./ham/lidInner.webp";
+import lidDome from "./ham/lidDome.webp";
+import lidEdge from "./ham/lidEdge.webp";
+import chestWell from "./ham/chestWell.webp";
+import chestBase from "./ham/chestBase.webp";
 import bgHome from "./home/bg.jpg";
-import Syamsiah from "./fonts/Syamsiah Arabic.ttf";
-import EB from "./fonts/EBGaramond-Medium.ttf";
-import Cinzel from "./fonts/Cinzel-VariableFont_wght.ttf";
+// Same URLs as the @font-face rules in index.css, so warming them here fills the
+// cache the browser uses for the real font loads (no second download).
+const Syamsiah = "/fonts/Syamsiah-Arabic.woff2";
+const EB = "/fonts/EBGaramond-Medium.woff2";
+const Cinzel = "/fonts/Cinzel-VariableFont_wght.woff2";
 
 // Static images are served by the "oasis-2026-static" Cloudflare Worker (see cdn/).
 const CLD = "https://static.bits-oasis.org/";

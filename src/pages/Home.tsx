@@ -11,26 +11,26 @@ import { useTransition } from "../context/TransitionProvider";
 import Nav from "../components/Nav";
 import ShootingStars from "../components/ShootingStars";
 import styles from "../styles/Home.module.scss";
-import instagramIcon from "../assets/links/instagram.png";
-import twitterIcon from "../assets/links/twitter.png";
-import LinkdinIcon from "../assets/links/linkdin.png";
-import youtubeIcon from "../assets/links/youtube.png";
-import bgPath from "../assets/links/bg.png";
+import instagramIcon from "../assets/links/instagram.webp";
+import twitterIcon from "../assets/links/twitter.webp";
+import LinkdinIcon from "../assets/links/linkdin.webp";
+import youtubeIcon from "../assets/links/youtube.webp";
+import bgPath from "../assets/links/bg.webp";
 const bg = "https://static.bits-oasis.org/bg.jpg";
 const sandImg = "https://static.bits-oasis.org/sandfinal.webp";
 const sandMob = "https://static.bits-oasis.org/maybefinalsorry.webp";
 const cloudSmall = "https://static.bits-oasis.org/cloudSmall.svg";
 const cloudBig = "https://static.bits-oasis.org/cloudBig.svg";
 const cloudThree = "https://static.bits-oasis.org/cloudThree.svg";
-const Castle = "https://static.bits-oasis.org/castlefinal2.png";
+const Castle = "https://static.bits-oasis.org/castlefinal2.webp";
 const Moon = "https://static.bits-oasis.org/Moon.webp";
 const LogoOasis = "https://static.bits-oasis.org/LogoOasisi.webp";
 /* The register button artwork is split into two layers so the shine can be
    masked to the carpet alone. Both files are expected to be exported on the
    SAME canvas as the old cactuschange.png — that is what lets them stack at
    inset: 0 and line back up into the original composition. */
-const RegCactus = "https://static.bits-oasis.org/regCactus.png";
-const RegCarpet = "https://static.bits-oasis.org/regCarpet.png";
+const RegCactus = "https://static.bits-oasis.org/regCactus.webp";
+const RegCarpet = "https://static.bits-oasis.org/regCarpet.webp";
 
 const camelLand = "https://static.bits-oasis.org/camel1.svg";
 const camelLand2 = "https://static.bits-oasis.org/camel2.svg";

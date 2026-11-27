@@ -2,30 +2,30 @@ import styles from "./Sponsers.module.scss";
 
 import background from "../../assets/home/bg.jpg";
 
-import Pepero from "../../assets/spons/pep.jpeg";
-import travel from "../../assets/spons/travel.jpeg";
-import Denver from "../../assets/spons/denver.jpeg";
-import Ksheer from "../../assets/spons/Ksheer.png";
+import Pepero from "../../assets/spons/pep.webp";
+import travel from "../../assets/spons/travel.webp";
+import Denver from "../../assets/spons/denver.webp";
+import Ksheer from "../../assets/spons/Ksheer.webp";
 import rungta from "../../assets/spons/rungta.jpeg";
-import campa from "../../assets/spons/campa.jpeg";
-import inglu from "../../assets/spons/ing.png";
-import tiny from "../../assets/spons/tiny.jpeg";
-import maa from "../../assets/spons/maa.png";
+import campa from "../../assets/spons/campa.webp";
+import inglu from "../../assets/spons/ing.webp";
+import tiny from "../../assets/spons/tiny.webp";
+import maa from "../../assets/spons/maa.webp";
 import too from "../../assets/spons/too-yum.jpg";
 import skppi from "../../assets/spons/skippi.jpg";
-import nuware from "../../assets/spons/nuware.png";
-import elova from "../../assets/spons/elova.png";
+import nuware from "../../assets/spons/nuware.webp";
+import elova from "../../assets/spons/elova.webp";
 import plum from "../../assets/spons/plum.png";
-import ms from "../../assets/spons/ms.jpg";
-import gaba from "../../assets/spons/gaba.png";
-import acer from "../../assets/spons/acer.png";
-import hdfc from "../../assets/spons/hdfc.png";
-import abhi from "../../assets/spons/abhibus.jpeg";
-import post from "../../assets/spons/post.png";
-import jio from "../../assets/spons/jio.png";
-import everything from "../../assets/spons/ever.png";
-import falcon from "../../assets/spons/flacon.jpeg";
-import qsw from "../../assets/spons/qsw.png";
+import ms from "../../assets/spons/ms.webp";
+import gaba from "../../assets/spons/gaba.webp";
+import acer from "../../assets/spons/acer.webp";
+import hdfc from "../../assets/spons/hdfc.webp";
+import abhi from "../../assets/spons/abhibus.webp";
+import post from "../../assets/spons/post.webp";
+import jio from "../../assets/spons/jio.webp";
+import everything from "../../assets/spons/ever.webp";
+import falcon from "../../assets/spons/flacon.webp";
+import qsw from "../../assets/spons/qsw.webp";
 
 const sponsorsData = {
   title: {

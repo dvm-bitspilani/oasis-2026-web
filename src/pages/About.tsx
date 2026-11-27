@@ -1545,16 +1545,16 @@ const backBg = "https://static.bits-oasis.org/bgBottom.webp";
 const leftCloud = "https://static.bits-oasis.org/leftCloud.webp";//
 const leftTop = "https://static.bits-oasis.org/pillarTop-trimmed.webp"; //
 const leftTopMob = "https://static.bits-oasis.org/leftTop-trimmed.webp";//
-const head = "https://static.bits-oasis.org/head.png";
+const head = "https://static.bits-oasis.org/head.webp";
 const lamp = "https://static.bits-oasis.org/lamp.webp";//
-const bgCon = "https://static.bits-oasis.org/bgCont.png";
+const bgCon = "https://static.bits-oasis.org/bgCont.webp";
 const play = "https://static.bits-oasis.org/play.webp";//
-const ff = "https://static.bits-oasis.org/ffControl.png";//
+const ff = "https://static.bits-oasis.org/ffControl.webp";//
 const playBtn = "https://static.bits-oasis.org/playBtn.webp";  //
-const bgVid = "https://static.bits-oasis.org/bgVideo.png";
+const bgVid = "https://static.bits-oasis.org/bgVideo.webp";
 const cover = "https://static.bits-oasis.org/cover.webp";//
 const backBtn = "https://static.bits-oasis.org/backBtn.webp";//
-const scrollVid = "https://static.bits-oasis.org/scrollVid.png";//
+const scrollVid = "https://static.bits-oasis.org/scrollVid.webp";//
 
 import { useTransition } from "../context/TransitionProvider";
 

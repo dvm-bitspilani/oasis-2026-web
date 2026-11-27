@@ -4,7 +4,7 @@ const closedBook =
   "https://static.bits-oasis.org/closedBook.webp";
 
 const openBook =
-  "https://static.bits-oasis.org/book.png";
+  "https://static.bits-oasis.org/book.webp";
 /* =====================================================
    DESKTOP TIMELINE (ms)   —   width >= FLIGHT_MIN_WIDTH
 

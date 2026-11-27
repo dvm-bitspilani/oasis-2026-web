@@ -7502,34 +7502,34 @@ import styles from "./Register.module.scss";
 import Reginput from "./reginput";
 
 const RegBg =
-  "https://static.bits-oasis.org/RegBg.png";
+  "https://static.bits-oasis.org/RegBg.webp";
 
 const leftbottom =
-  "https://static.bits-oasis.org/leftbottom.png";
+  "https://static.bits-oasis.org/leftbottom.webp";
 
 const rightbottom =
-  "https://static.bits-oasis.org/rightbottom.png";
+  "https://static.bits-oasis.org/rightbottom.webp";
 
 const lefttop =
-  "https://static.bits-oasis.org/lefttop.png";
+  "https://static.bits-oasis.org/lefttop.webp";
 
 const leftmiddle =
-  "https://static.bits-oasis.org/leftmiddle.png";
+  "https://static.bits-oasis.org/leftmiddle.webp";
 
 const rightmid =
-  "https://static.bits-oasis.org/rightmid.png";
+  "https://static.bits-oasis.org/rightmid.webp";
 
 const righttop =
-  "https://static.bits-oasis.org/righttop.png";
+  "https://static.bits-oasis.org/righttop.webp";
 
 const book =
-  "https://static.bits-oasis.org/book.png";
+  "https://static.bits-oasis.org/book.webp";
 
 const buttonBg =
-  "https://static.bits-oasis.org/buttonbg.png";
+  "https://static.bits-oasis.org/buttonbg.webp";
 
 const tajmahal =
-  "https://static.bits-oasis.org/tajMahal.png";
+  "https://static.bits-oasis.org/tajMahal.webp";
 
 const backBtn =
   "https://static.bits-oasis.org/regBackButton.webp";

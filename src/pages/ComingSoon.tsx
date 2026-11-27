@@ -7,7 +7,7 @@ import styles from "../styles/ComingSoon.module.scss";
 const bg =
   "https://static.bits-oasis.org/bg.jpg";
 
-import sandImg from "../assets/Sand2.png" 
+import sandImg from "../assets/Sand2.webp" 
 
 const cloudSmall =
   "https://static.bits-oasis.org/cloudSmall.svg";
@@ -19,7 +19,7 @@ const cloudThree =
   "https://static.bits-oasis.org/cloudThree.svg";
 
 const Moon =
-  "https://static.bits-oasis.org/Moon.png";
+  "https://static.bits-oasis.org/Moon-png.webp";
 
 import ShootingStars from "../components/ShootingStars";
 

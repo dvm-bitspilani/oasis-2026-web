@@ -3944,32 +3944,32 @@ import ConfirmModal from "../ConfirmModal/ConfirmModal";
 import EventsModal from "../EventsModal/EventsModal";
 
 const bg =
-  "https://static.bits-oasis.org/inputBg.png";
+  "https://static.bits-oasis.org/inputBg.webp";
 const btn =
-  "https://static.bits-oasis.org/btn.png";
+  "https://static.bits-oasis.org/btn.webp";
 const RegBg =
-  "https://static.bits-oasis.org/RegBg.png";
+  "https://static.bits-oasis.org/RegBg.webp";
 const searchBg =
   "https://static.bits-oasis.org/searchBg.png";
 
 const leftbottom =
-  "https://static.bits-oasis.org/leftbottom.png";
+  "https://static.bits-oasis.org/leftbottom.webp";
 const lefttop =
-  "https://static.bits-oasis.org/lefttop.png";
+  "https://static.bits-oasis.org/lefttop.webp";
 const rightbottom =
-  "https://static.bits-oasis.org/rightbottom.png";
+  "https://static.bits-oasis.org/rightbottom.webp";
 const righttop =
-  "https://static.bits-oasis.org/righttop.png";
+  "https://static.bits-oasis.org/righttop.webp";
 const rightmid =
-  "https://static.bits-oasis.org/rightmid.png";
+  "https://static.bits-oasis.org/rightmid.webp";
 const backBtn =
   "https://static.bits-oasis.org/regBackButton.webp";
 const book =
-  "https://static.bits-oasis.org/book.png";
+  "https://static.bits-oasis.org/book.webp";
 const line =
-  "https://static.bits-oasis.org/line.png";
+  "https://static.bits-oasis.org/line.webp";
 const wheel =
-  "https://static.bits-oasis.org/wheel.png";
+  "https://static.bits-oasis.org/wheel.webp";
 
 interface Event {
   id: number;

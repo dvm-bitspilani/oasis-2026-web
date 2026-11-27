@@ -4,19 +4,19 @@ import styles from "./Instructions.module.scss";
 import { GoogleLogin } from "@react-oauth/google";
 import InstructionModal from "../InstructionModal/InstructionModal";
 const leftbottom =
-  "https://static.bits-oasis.org/leftbottom.png";
+  "https://static.bits-oasis.org/leftbottom.webp";
 
 const rightbottom =
-  "https://static.bits-oasis.org/rightbottom.png";
+  "https://static.bits-oasis.org/rightbottom.webp";
 
 const lefttop =
-  "https://static.bits-oasis.org/lefttop.png";
+  "https://static.bits-oasis.org/lefttop.webp";
 
 const righttop =
-  "https://static.bits-oasis.org/righttop.png";
+  "https://static.bits-oasis.org/righttop.webp";
 
 const rightmid =
-  "https://static.bits-oasis.org/rightmid.png";
+  "https://static.bits-oasis.org/rightmid.webp";
 
 const book =
   "https://static.bits-oasis.org/closedBook.webp";

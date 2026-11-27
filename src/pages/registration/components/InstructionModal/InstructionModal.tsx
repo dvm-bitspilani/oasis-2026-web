@@ -8,10 +8,10 @@ import {
 import styles from "./InstructionModal.module.scss";
 
 const scrollBar =
-  "https://static.bits-oasis.org/line.png";
+  "https://static.bits-oasis.org/line.webp";
 
 const scrollHead =
-  "https://static.bits-oasis.org/wheel.png";
+  "https://static.bits-oasis.org/wheel.webp";
 
 const modalFrame =
   "https://static.bits-oasis.org/modalFrame.webp";

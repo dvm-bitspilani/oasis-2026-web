@@ -6,13 +6,13 @@ import styles from "../styles/Contact.module.scss";
 import back from "../assets/contact/backButton.webp";
 
 import dvm from "../assets/contact/avyaktVerma.webp";
-import pcr from "../assets/contact/snehaSrivastava1.jpeg";
+import pcr from "../assets/contact/snehaSrivastava1.webp";
 import adp from "../assets/contact/devanshAgarwal.jpg";
-import spons from "../assets/contact/prafulMalik.jpg";
+import spons from "../assets/contact/prafulMalik.webp";
 import controls from "../assets/contact/shreyasAnand.webp";
 import recnacc from "../assets/contact/prithviGowda.webp";
 import prez from "../assets/contact/pulkitBhardwaj.webp";
-import gensec from "../assets/contact/kushalPoosala.jpeg";
+import gensec from "../assets/contact/kushalPoosala.webp";
 
 
 import ContactCard from "../components/ContactCard";
