@@ -7502,37 +7502,37 @@ import styles from "./Register.module.scss";
 import Reginput from "./reginput";
 
 const RegBg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/RegBg.png";
+  "https://static.bits-oasis.org/RegBg.webp";
 
 const leftbottom =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/leftbottom.png";
+  "https://static.bits-oasis.org/leftbottom.webp";
 
 const rightbottom =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/rightbottom.png";
+  "https://static.bits-oasis.org/rightbottom.webp";
 
 const lefttop =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/lefttop.png";
+  "https://static.bits-oasis.org/lefttop.webp";
 
 const leftmiddle =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/leftmiddle.png";
+  "https://static.bits-oasis.org/leftmiddle.webp";
 
 const rightmid =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/rightmid.png";
+  "https://static.bits-oasis.org/rightmid.webp";
 
 const righttop =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/righttop.png";
+  "https://static.bits-oasis.org/righttop.webp";
 
 const book =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/book.png";
+  "https://static.bits-oasis.org/book.webp";
 
 const buttonBg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/buttonbg.png";
+  "https://static.bits-oasis.org/buttonbg.webp";
 
 const tajmahal =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/tajMahal.png";
+  "https://static.bits-oasis.org/tajMahal.webp";
 
 const backBtn =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/regBackButton.webp";
+  "https://static.bits-oasis.org/regBackButton.webp";
 import statesData from "./cities.json";
 
 interface RegProps {

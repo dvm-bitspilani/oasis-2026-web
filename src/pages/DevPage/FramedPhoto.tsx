@@ -1,5 +1,5 @@
 import styles from "../../styles/DevPage/FramedPhoto.module.scss";
-import frame from "../../assets/DevPage/character.png"; // the golden oval frame (same for everyone)
+import frame from "../../assets/DevPage/character.webp"; // the golden oval frame (same for everyone)
 
 interface FramedPhotoProps {
   image?: string; // the person's own photo; if empty a neutral placeholder is shown inside the frame

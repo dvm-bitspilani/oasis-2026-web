@@ -296,8 +296,8 @@
   position: absolute;
   inset: 0;
   background: radial-gradient(circle at center, #671c07 0%, #400e00 100%);
-  -webkit-mask-image: url("../../../../assets/registration/reg/inputBgFilled.png");
-  mask-image: url("../../../../assets/registration/reg/inputBgFilled.png");
+  -webkit-mask-image: url("../../../../assets/registration/reg/inputBgFilled.webp");
+  mask-image: url("../../../../assets/registration/reg/inputBgFilled.webp");
   -webkit-mask-size: 100% 100%;
   mask-size: 100% 100%;
   -webkit-mask-position: center;
@@ -751,7 +751,7 @@
   min-height: 55px;
   padding: 0;
   border: none;
-  background-image: url("../../../../assets/registration/reg/btn.png");
+  background-image: url("../../../../assets/registration/reg/btn.webp");
   background-position: center;
   background-size: contain;
   background-repeat: no-repeat;

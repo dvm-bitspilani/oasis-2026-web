@@ -1,0 +1,15 @@
+{
+  // Static image host for the OASIS 2026 site (replaces the old Cloudinary account).
+  // Deploy with `npm run cdn:deploy` from the repo root.
+  "name": "oasis-2026-static",
+  // Dvmwebmaster account, which owns the bits-oasis.org zone.
+  "account_id": "e6ad8a6f22a88b57a02e176325692373",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "none"
+  },
+  "routes": [
+    { "pattern": "static.bits-oasis.org", "custom_domain": true }
+  ]
+}

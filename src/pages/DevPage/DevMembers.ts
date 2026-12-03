@@ -10,18 +10,18 @@
 // If someone has no photo yet, delete their `image:` line: the shared placeholder is used.
 
 // Frontend
-import archit from "../../assets/DevPage/front/archit.jpeg";
-import ujaas from "../../assets/DevPage/front/ujaas.jpeg";
-import gantavya from "../../assets/DevPage/front/gantavya.png";
-import aryaveer from "../../assets/DevPage/front/veer.jpeg";
+import archit from "../../assets/DevPage/front/archit.webp";
+import ujaas from "../../assets/DevPage/front/ujaas.webp";
+import gantavya from "../../assets/DevPage/front/gantavya.webp";
+import aryaveer from "../../assets/DevPage/front/veer.webp";
 // Backend
-import abhiraj from "../../assets/DevPage/back/abhi.png";
-import akshat from "../../assets/DevPage/back/akshat.jpg";
-import raghav from "../../assets/DevPage/back/raghav.jpeg";
-import ishan from "../../assets/DevPage/back/ishan.jpg";
+import abhiraj from "../../assets/DevPage/back/abhi.webp";
+import akshat from "../../assets/DevPage/back/akshat.webp";
+import raghav from "../../assets/DevPage/back/raghav.webp";
+import ishan from "../../assets/DevPage/back/ishan.webp";
 // UI/UX
-import augustya from "../../assets/DevPage/design/agastya.png";
-import shayan from "../../assets/DevPage/design/shayan.jpeg";
+import augustya from "../../assets/DevPage/design/agastya.webp";
+import shayan from "../../assets/DevPage/design/shayan.webp";
 import krishna from "../../assets/DevPage/design/krishna.jpg";
 import agrima from "../../assets/DevPage/design/agrima.jpg";
 import drivjot from "../../assets/DevPage/design/driv.jpg";

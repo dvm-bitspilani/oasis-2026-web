@@ -1539,22 +1539,22 @@
 
 import styles from "../styles/About.module.scss";
 
-const bgback = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418120/bgback.webp";
-const cloud = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418122/cloud.webp";
-const backBg = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418120/bgBottom.webp";
-const leftCloud = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418215/leftCloud.webp";//
-const leftTop = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418356/pillarTop-trimmed.webp"; //
-const leftTopMob = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418222/leftTop-trimmed.webp";//
-const head = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418214/head.png";
-const lamp = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418215/lamp.webp";//
-const bgCon = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790412288/bgCont.png";
-const play = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418372/play.webp";//
-const ff = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418213/ffControl.png";//
-const playBtn = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418372/playBtn.webp";  //
-const bgVid = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790412288/bgVideo.png";
-const cover = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418147/cover.webp";//
-const backBtn = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418120/backBtn.webp";//
-const scrollVid = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418373/scrollVid.png";//
+const bgback = "https://static.bits-oasis.org/bgback.webp";
+const cloud = "https://static.bits-oasis.org/cloud.webp";
+const backBg = "https://static.bits-oasis.org/bgBottom.webp";
+const leftCloud = "https://static.bits-oasis.org/leftCloud.webp";//
+const leftTop = "https://static.bits-oasis.org/pillarTop-trimmed.webp"; //
+const leftTopMob = "https://static.bits-oasis.org/leftTop-trimmed.webp";//
+const head = "https://static.bits-oasis.org/head.webp";
+const lamp = "https://static.bits-oasis.org/lamp.webp";//
+const bgCon = "https://static.bits-oasis.org/bgCont.webp";
+const play = "https://static.bits-oasis.org/play.webp";//
+const ff = "https://static.bits-oasis.org/ffControl.webp";//
+const playBtn = "https://static.bits-oasis.org/playBtn.webp";  //
+const bgVid = "https://static.bits-oasis.org/bgVideo.webp";
+const cover = "https://static.bits-oasis.org/cover.webp";//
+const backBtn = "https://static.bits-oasis.org/backBtn.webp";//
+const scrollVid = "https://static.bits-oasis.org/scrollVid.webp";//
 
 import { useTransition } from "../context/TransitionProvider";
 

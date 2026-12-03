@@ -3,10 +3,10 @@
   import ReactDOM from "react-dom";
 
 const modalFrameMobile =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/modalFrameMobile.webp";
+  "https://static.bits-oasis.org/modalFrameMobile.webp";
 
 const bannerBg =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/inputBg.png";
+  "https://static.bits-oasis.org/inputBg.webp";
 
   type PropsType = {
     handleEvent: () => void;

@@ -3,15 +3,15 @@ import type { MouseEvent, RefObject } from "react";
 import CharacterMobile from "./CharacterMobile";
 import { MEMBERS } from "./DevMembers";
 import styles from "../../styles/DevPage/Devpagemobile.module.scss";
-import bgphone from "../../assets/DevPage/bgphone.png";
-import heading from "../../assets/DevPage/heading.png";
-import Frontend from "../../assets/DevPage/Frontend.png";
-import Backend from "../../assets/DevPage/Backend.png";
-import Ui from "../../assets/DevPage/ui.png";
-import BackButton from "../../assets/DevPage/BackButton.png";
-import bgPink from "../../assets/DevPage/bpPink.png";
-import bgPurple from "../../assets/DevPage/bgPurple.png";
-import bgBlue from "../../assets/DevPage/bgBlue.png";
+import bgphone from "../../assets/DevPage/bgphone.webp";
+import heading from "../../assets/DevPage/heading.webp";
+import Frontend from "../../assets/DevPage/Frontend.webp";
+import Backend from "../../assets/DevPage/Backend.webp";
+import Ui from "../../assets/DevPage/ui.webp";
+import BackButton from "../../assets/DevPage/BackButton.webp";
+import bgPink from "../../assets/DevPage/bpPink.webp";
+import bgPurple from "../../assets/DevPage/bgPurple.webp";
+import bgBlue from "../../assets/DevPage/bgBlue.webp";
 type Vertical = "Frontend" | "Backend" | "Ui";
 type Direction = "left" | "right";
 // Fixed cycle order for the ‹ › arrows
@@ -103,6 +103,13 @@ export default function DevPageMobile() {
     if (transition) return; // a curtain is already sliding, ignore extra taps
     setTransition({ to: name, direction: "right" });
   };
+
+  // /DevPage?team=backend (or frontend / ui) opens that vertical on load
+  useEffect(() => {
+    const team = new URLSearchParams(window.location.search).get("team")?.toLowerCase();
+    const name = VERTICAL_ORDER.find((v) => v.toLowerCase() === team);
+    if (name) goToVertical(name);
+  }, []);
 
   // ───────── FADE where the scrolling cards are cut off ─────────
   // Top edge fades once you have scrolled down; bottom edge fades while more is below.

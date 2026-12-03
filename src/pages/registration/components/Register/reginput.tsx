@@ -129,10 +129,10 @@ import styles from "./Reginput.module.scss";
 
 
 const inputLine =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/inputLine.png";
+  "https://static.bits-oasis.org/inputLine.webp";
 
 const Leaf =
-  "https://res.cloudinary.com/bhfhuzru/image/upload/leaf.png";
+  "https://static.bits-oasis.org/leaf.webp";
 
 import type { ReactNode } from "react";
 import type { UseFormRegisterReturn } from "react-hook-form";

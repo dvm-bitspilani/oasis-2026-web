@@ -27,13 +27,13 @@ import pageBg from "../assets/contact/page.webp";
 import pageMobBg from "../assets/contact/pageMob.webp";
 
 import dvm from "../assets/contact/avyaktVerma.webp";
-import pcr from "../assets/contact/snehaSrivastava1.jpeg";
+import pcr from "../assets/contact/snehaSrivastava1.webp";
 import adp from "../assets/contact/devanshAgarwal.jpg";
-import spons from "../assets/contact/prafulMalik.jpg";
+import spons from "../assets/contact/prafulMalik.webp";
 import controls from "../assets/contact/shreyasAnand.webp";
 import recnacc from "../assets/contact/prithviGowda.webp";
 import prez from "../assets/contact/pulkitBhardwaj.webp";
-import gensec from "../assets/contact/kushalPoosala.jpeg";
+import gensec from "../assets/contact/kushalPoosala.webp";
 
 // ---------- Events assets ----------
 import dramaVase from "../assets/Events/dramaVase.webp";
@@ -64,85 +64,85 @@ import Metamorphosis from "../assets/Events/metamorphosis.webp";
 import Hypercut from "../assets/Events/hypercut.webp";
 
 // ---------- About assets ----------
-const bgback = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418120/bgback.webp";
-const cloud = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418122/cloud.webp";
-const backBg = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418120/bgBottom.webp";
-const leftCloud = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418215/leftCloud.webp";
-const leftTop = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418356/pillarTop-trimmed.webp";
-const leftTopMob = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418222/leftTop-trimmed.webp";
-const head = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418214/head.png";
-const lamp = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418215/lamp.webp";
-const bgCon = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790412288/bgCont.png";
-const play = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418372/play.webp";
-const ff = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418213/ffControl.png";
-const playBtn = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418372/playBtn.webp";
-const bgVid = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790412288/bgVideo.png";
-const cover = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418147/cover.webp";
-const backBtn = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418120/backBtn.webp";
-const scrollVid = "https://res.cloudinary.com/bhfhuzru/image/upload/v1790418373/scrollVid.png";
+const bgback = "https://static.bits-oasis.org/bgback.webp";
+const cloud = "https://static.bits-oasis.org/cloud.webp";
+const backBg = "https://static.bits-oasis.org/bgBottom.webp";
+const leftCloud = "https://static.bits-oasis.org/leftCloud.webp";
+const leftTop = "https://static.bits-oasis.org/pillarTop-trimmed.webp";
+const leftTopMob = "https://static.bits-oasis.org/leftTop-trimmed.webp";
+const head = "https://static.bits-oasis.org/head.webp";
+const lamp = "https://static.bits-oasis.org/lamp.webp";
+const bgCon = "https://static.bits-oasis.org/bgCont.webp";
+const play = "https://static.bits-oasis.org/play.webp";
+const ff = "https://static.bits-oasis.org/ffControl.webp";
+const playBtn = "https://static.bits-oasis.org/playBtn.webp";
+const bgVid = "https://static.bits-oasis.org/bgVideo.webp";
+const cover = "https://static.bits-oasis.org/cover.webp";
+const backBtn = "https://static.bits-oasis.org/backBtn.webp";
+const scrollVid = "https://static.bits-oasis.org/scrollVid.webp";
 
 
 // ---------- Dev page assets ----------
 // back team
-import devBackAbhi from "../assets/DevPage/back/abhi.png";
-import devBackAkshat from "../assets/DevPage/back/akshat.jpg";
-import devBackIshan from "../assets/DevPage/back/ishan.jpg";
-import devBackRaghav from "../assets/DevPage/back/raghav.jpeg";
+import devBackAbhi from "../assets/DevPage/back/abhi.webp";
+import devBackAkshat from "../assets/DevPage/back/akshat.webp";
+import devBackIshan from "../assets/DevPage/back/ishan.webp";
+import devBackRaghav from "../assets/DevPage/back/raghav.webp";
 // design team
-import devDesignAgastya from "../assets/DevPage/design/agastya.png";
+import devDesignAgastya from "../assets/DevPage/design/agastya.webp";
 import devDesignAgrima from "../assets/DevPage/design/agrima.jpg";
 import devDesignDriv from "../assets/DevPage/design/driv.jpg";
 import devDesignKrishna from "../assets/DevPage/design/krishna.jpg";
-import devDesignParin from "../assets/DevPage/design/parin.jpeg";
-import devDesignShayan from "../assets/DevPage/design/shayan.jpeg";
+import devDesignParin from "../assets/DevPage/design/parin.webp";
+import devDesignShayan from "../assets/DevPage/design/shayan.webp";
 // frontend team
-import devFrontArchit from "../assets/DevPage/front/archit.jpeg";
-import devFrontGantavya from "../assets/DevPage/front/gantavya.png";
-import devFrontUjaas from "../assets/DevPage/front/ujaas.jpeg";
-import devFrontVeer from "../assets/DevPage/front/veer.jpeg";
+import devFrontArchit from "../assets/DevPage/front/archit.webp";
+import devFrontGantavya from "../assets/DevPage/front/gantavya.webp";
+import devFrontUjaas from "../assets/DevPage/front/ujaas.webp";
+import devFrontVeer from "../assets/DevPage/front/veer.webp";
 // shared images
-import devBackButton from "../assets/DevPage/BackButton.png";
-import devBackend from "../assets/DevPage/Backend.png";
-import devBg from "../assets/DevPage/bg.png";
-import devBgBlue from "../assets/DevPage/bgBlue.png";
-import devBgPhone from "../assets/DevPage/bgphone.png";
-import devBgPurple from "../assets/DevPage/bgPurple.png";
-import devBpPink from "../assets/DevPage/bpPink.png";
-import devCharacter from "../assets/DevPage/character.png";
-import devFrontend from "../assets/DevPage/Frontend.png";
-import devHeading from "../assets/DevPage/heading.png";
-import devProfile from "../assets/DevPage/profile.png";
-import devRightTop from "../assets/DevPage/rightTop.png";
-import devSideCurtain from "../assets/DevPage/sideCurtain.png";
-import devSideCurtainBlue from "../assets/DevPage/sideCurtainBlue.png";
+import devBackButton from "../assets/DevPage/BackButton.webp";
+import devBackend from "../assets/DevPage/Backend.webp";
+import devBg from "../assets/DevPage/bg.webp";
+import devBgBlue from "../assets/DevPage/bgBlue.webp";
+import devBgPhone from "../assets/DevPage/bgphone.webp";
+import devBgPurple from "../assets/DevPage/bgPurple.webp";
+import devBpPink from "../assets/DevPage/bpPink.webp";
+import devCharacter from "../assets/DevPage/character.webp";
+import devFrontend from "../assets/DevPage/Frontend.webp";
+import devHeading from "../assets/DevPage/heading.webp";
+import devProfile from "../assets/DevPage/profile.webp";
+import devRightTop from "../assets/DevPage/rightTop.webp";
+import devSideCurtain from "../assets/DevPage/sideCurtain.webp";
+import devSideCurtainBlue from "../assets/DevPage/sideCurtainBlue.webp";
 
 
 // ---------- Sponsors assets ----------
 import sponsBg from "../assets/home/bg.jpg";
-import sponsPepero from "../assets/spons/pep.jpeg";
-import sponsTravel from "../assets/spons/travel.jpeg";
-import sponsDenver from "../assets/spons/denver.jpeg";
-import sponsKsheer from "../assets/spons/Ksheer.png";
+import sponsPepero from "../assets/spons/pep.webp";
+import sponsTravel from "../assets/spons/travel.webp";
+import sponsDenver from "../assets/spons/denver.webp";
+import sponsKsheer from "../assets/spons/Ksheer.webp";
 import sponsRungta from "../assets/spons/rungta.jpeg";
-import sponsCampa from "../assets/spons/campa.jpeg";
-import sponsInglu from "../assets/spons/ing.png";
-import sponsTiny from "../assets/spons/tiny.jpeg";
-import sponsMaa from "../assets/spons/maa.png";
+import sponsCampa from "../assets/spons/campa.webp";
+import sponsInglu from "../assets/spons/ing.webp";
+import sponsTiny from "../assets/spons/tiny.webp";
+import sponsMaa from "../assets/spons/maa.webp";
 import sponsToo from "../assets/spons/too-yum.jpg";
 import sponsSkippi from "../assets/spons/skippi.jpg";
-import sponsNuware from "../assets/spons/nuware.png";
-import sponsElova from "../assets/spons/elova.png";
+import sponsNuware from "../assets/spons/nuware.webp";
+import sponsElova from "../assets/spons/elova.webp";
 import sponsPlum from "../assets/spons/plum.png";
-import sponsMs from "../assets/spons/ms.jpg";
-import sponsGaba from "../assets/spons/gaba.png";
-import sponsAcer from "../assets/spons/acer.png";
-import sponsHdfc from "../assets/spons/hdfc.png";
-import sponsAbhi from "../assets/spons/abhibus.jpeg";
-import sponsPost from "../assets/spons/post.png";
-import sponsJio from "../assets/spons/jio.png";
-import sponsEverything from "../assets/spons/ever.png";
-import sponsFalcon from "../assets/spons/flacon.jpeg";
-import sponsQsw from "../assets/spons/qsw.png";
+import sponsMs from "../assets/spons/ms.webp";
+import sponsGaba from "../assets/spons/gaba.webp";
+import sponsAcer from "../assets/spons/acer.webp";
+import sponsHdfc from "../assets/spons/hdfc.webp";
+import sponsAbhi from "../assets/spons/abhibus.webp";
+import sponsPost from "../assets/spons/post.webp";
+import sponsJio from "../assets/spons/jio.webp";
+import sponsEverything from "../assets/spons/ever.webp";
+import sponsFalcon from "../assets/spons/flacon.webp";
+import sponsQsw from "../assets/spons/qsw.webp";
 
 
 const ABOUT_ASSETS = [
