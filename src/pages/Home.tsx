@@ -9,7 +9,7 @@ import {
 import gsap from "gsap";
 import { useTransition } from "../context/TransitionProvider";
 import Nav from "../components/Nav";
-import LogoOasis from "../assets/oasis26logo.png"
+// import LogoOasis from "../assets/oasis26logo.png"
 import ShootingStars from "../components/ShootingStars";
 import styles from "../styles/Home.module.scss";
 import instagramIcon from "../assets/links/instagram.webp";
