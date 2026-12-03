@@ -104,6 +104,13 @@ export default function DevPageMobile() {
     setTransition({ to: name, direction: "right" });
   };
 
+  // /DevPage?team=backend (or frontend / ui) opens that vertical on load
+  useEffect(() => {
+    const team = new URLSearchParams(window.location.search).get("team")?.toLowerCase();
+    const name = VERTICAL_ORDER.find((v) => v.toLowerCase() === team);
+    if (name) goToVertical(name);
+  }, []);
+
   // ───────── FADE where the scrolling cards are cut off ─────────
   // Top edge fades once you have scrolled down; bottom edge fades while more is below.
   // The fade grows smoothly over the first FADE_PX pixels of scrolling.
